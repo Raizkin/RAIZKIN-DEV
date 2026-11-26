@@ -62,7 +62,7 @@ export const profile = {
         "Responsive"
       ],
       "link": "/showcase/bohonos/index.html",
-      "github": ""
+      "github": "https://github.com/Raizkin/bohonos-school"
     },
 
 
@@ -74,9 +74,9 @@ export const profile = {
         "React",
         "Tailwind CSS",
         "Vite"
-      ],
+],      
       "link": "/showcase/euro-koshyk",
-      "github": ""
+      "github": "https://github.com/Raizkin/Euro-Koshyk"
     },
 
 
@@ -91,7 +91,7 @@ export const profile = {
         "API"
       ],
       "link": "/weather",
-      "github": ""
+      "github": "https://github.com/Raizkin/weatherDashboard"
     },
 
     
