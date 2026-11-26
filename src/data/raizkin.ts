@@ -42,6 +42,14 @@ export const profile = {
     "discord": ""
   },
   "projects": [
+    {
+      "title": "Flowboard",
+      "description": "A calm, responsive project management workspace with Kanban boards, tasks, deadlines and team collaboration.",
+      "image": "/projects/flowboard.svg",
+      "tags": ["Next.js", "TypeScript", "Supabase Auth", "Kanban"],
+      "link": "/showcase/flowboard/index.html",
+      "github": "https://github.com/Raizkin/flowboard"
+    },
 
     {
       "title": "Bohonos English School",
